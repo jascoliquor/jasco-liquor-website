@@ -60,7 +60,8 @@ public/
 2. Item fields: `name`, `pic` (file in `public/images/deals/<pic>.webp`, bottle cut out on a
    clear background), `size`, `price` as a string like `"32.99"`, `qty: 2` for "2 for",
    `tax: true` for "Tax included", `shelf` = which home-page bottle it sits beside
-   (`whiskey`, `cognac`, `tequila`, `vodka`, `gin`, `wine`).
+   (`whiskey`, `cognac`, `tequila`, `vodka`, `gin`, `wine`). Leave it out to show the deal only on
+   /deals/; more than 4 per bottle covers the bottle on phones.
 3. When `ends` passes, the whole site goes back to normal by itself (open pages reload within 20 s)
    and /deals/ says no sale is posted. Nothing has to be removed, but once it is over, set
    `JASCO_SALE` back to `null`, delete that sale's pictures and theme CSS. The 2026 Thanksgiving

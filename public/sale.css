@@ -73,7 +73,7 @@ html:not(.sale) .sale-only, html.sale .no-sale-only { display: none !important; 
 }
 @media (min-width: 1100px) {
   .group { flex: var(--n) 1 calc(var(--n) * 22%); }
-  .card { flex: 1 1 0; }
+  .card { flex: 1 1 22%; }
 }
 /* Upright phones and tablets: the sale words need more of the screen than the normal ones. */
 @media (max-width: 1100px) and (max-aspect-ratio: 1/1) {
