@@ -42,7 +42,6 @@ window.JASCO_SALE = {
     { title: "Cognac & Brandy", items: [
       { name: "Hennessy V.S", pic: "hennessy-175", size: "Half Gallon", price: "69.99", shelf: "cognac" },
       { name: "Hennessy V.S", pic: "hennessy-175", size: "Liter", price: "49.99", shelf: "cognac" },
-      { name: "Hennessy V.S", pic: "hennessy-vs", size: "750ml", price: "32.99" },
       { name: "D’Ussé VSOP", pic: "dusse", size: "Half Gallon", price: "87.99", shelf: "cognac" },
       { name: "Paul Masson Brandy", pic: "paul-masson", size: "750ml", qty: 2, price: "20.00", tax: true, shelf: "cognac" }
     ] },
