@@ -54,7 +54,7 @@ window.JASCO_SALE = {
       { name: "Grey Goose Vodka", pic: "grey-goose", size: "Pint", qty: 2, price: "19.99", shelf: "vodka" }
     ] },
     { title: "Premium Bourbon", items: [
-      { name: "Blanton’s Single Barrel", pic: "blantons", size: "750ml", price: "79.99", shelf: "whiskey" },
+      { name: "Blanton’s Single Barrel", pic: "blantons", size: "750ml", price: "89.99", shelf: "whiskey" },
       { name: "Blanton’s Single Barrel Store Pick", pic: "blantons", size: "750ml", price: "89.99" },
       { name: "Blanton’s Gold Store Pick", pic: "blantons-gold", size: "750ml", price: "149.99", shelf: "whiskey" }
     ] },
