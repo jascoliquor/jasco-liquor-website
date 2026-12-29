@@ -60,6 +60,10 @@ html:not(.sale) .sale-only, html.sale .no-sale-only { display: none !important; 
 .card-name, .card-size { padding: 0 calc(min(34cqi, 130px) + 16px) 0 14px; }
 .card-name { margin-top: 14px; font-weight: 800; font-size: 1.25rem; line-height: 1.12; letter-spacing: -.015em; }
 .card-size { margin-top: 3px; color: var(--sale-soft); font-size: 1.0625rem; }
+/* A bottle shown without a price: a line and the name in its place. */
+.card-lead { padding: 6px calc(min(34cqi, 130px) + 16px) 0 14px; font-size: 1.0625rem; font-weight: 600; line-height: 1.2; }
+.is-lead .card-name { margin-top: 4px; font-size: 1.75rem; font-weight: 900; line-height: 1; letter-spacing: -.03em; color: var(--red); }
+.is-lead .card-size { margin-top: 8px; }
 .card-tax { margin-top: 8px; padding: 7px 22px 7px 14px; border-top-right-radius: 14px; background: var(--yellow); color: var(--ink); font-size: 1.125rem; letter-spacing: 0; }
 @container (max-width: 270px) { .card-tax { padding-right: 12px; font-size: 1rem; } }
 .fine { padding: 12px 20px; background: var(--ink); color: #fff; font-weight: 700; text-align: center; text-wrap: balance; }

@@ -30,12 +30,20 @@
 
   /* The same deal on /deals, as a flyer cell: big price, name, size, yellow tab, bottle picture. */
   function card(item) {
-    var li = el("li", "card"), text = el("div", "card-text"), cost = el("p", "card-cost"), price = el("b", "card-price"), cents = el("small"), p = item.price.split(".");
+    var li = el("li", "card"), text = el("div", "card-text"), cost = el("p", "card-cost"), price = el("b", "card-price"), cents = el("small"), p = (item.price || "").split(".");
     if (item.pic) {
       var img = el("img", "card-pic");
       img.src = "/images/deals/" + item.pic + ".webp";
       img.alt = "";
       li.appendChild(img);
+    }
+    if (item.lead) {
+      li.classList.add("is-lead");
+      text.appendChild(el("p", "card-lead", item.lead));
+      text.appendChild(el("h3", "card-name", item.name));
+      if (item.size) text.appendChild(el("p", "card-size", item.size));
+      li.appendChild(text);
+      return li;
     }
     if (item.qty) { cost.appendChild(el("span", "card-qty", item.qty + " for")); cost.append(" "); }
     cents.append(el("span", "sr", "."), p[1] || "00");
