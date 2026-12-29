@@ -21,9 +21,9 @@ html:not(.sale) .sale-only, html.sale .no-sale-only { display: none !important; 
 .deal-size { color: var(--sale-soft); font-size: .9375rem; white-space: nowrap; }
 .kind .deal-size { color: var(--soft); }
 .deal-cost { flex: none; text-align: right; line-height: 1; }
-.deal-line { display: inline-flex; align-items: baseline; gap: 7px; white-space: nowrap; }
-.deal-qty { font-weight: 650; font-size: 1rem; }
-.deal-price { font-weight: 800; font-stretch: 80%; font-size: 1.8rem; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--maroon); }
+.deal-line { display: inline-flex; align-items: baseline; white-space: nowrap; }
+.deal-qty, .deal-price { font-weight: 800; font-stretch: 80%; font-size: 1.8rem; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.deal-price { color: var(--maroon); }
 /* "Tax included" badge */
 .deal-tax, .card-tax { display: block; width: fit-content; background: var(--maroon); color: #fff; font-weight: 800; font-stretch: 88%; line-height: 1; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
 .deal-tax { margin: 5px 0 0 auto; padding: 4px 7px; font-size: .875rem; }
@@ -51,9 +51,10 @@ html:not(.sale) .sale-only, html.sale .no-sale-only { display: none !important; 
 @container (min-width: 460px) { .card-pic { right: auto; left: 320px; } }
 /* The price sits in front of the bottle, as on the flyer. */
 .card-text { position: relative; min-height: 236px; padding: 14px 0 22px; }
-.card-cost { display: flex; align-items: center; gap: 8px; padding-left: 14px; line-height: 1; }
-.card-qty { width: min-content; font-weight: 900; font-size: 1.375rem; line-height: .95; text-align: center; text-transform: uppercase; }
-.card-price { display: flex; align-items: flex-start; position: relative; font-weight: 900; font-stretch: 88%; font-size: clamp(4.4rem, 27cqi, 6rem); line-height: .86; letter-spacing: -.045em; color: var(--red); }
+.card-cost { display: flex; align-items: flex-start; padding-left: 14px; line-height: 1; }
+.card-qty, .card-price { position: relative; font-weight: 900; font-stretch: 88%; font-size: clamp(4.4rem, 27cqi, 6rem); line-height: .86; letter-spacing: -.045em; }
+.card-qty { margin-right: .07em; white-space: nowrap; }
+.card-price { display: flex; align-items: flex-start; color: var(--red); }
 .card-price small { font-size: .52em; line-height: .95; letter-spacing: -.03em; }
 .card-price small:first-child { margin-right: .04em; }
 .card-price small:last-child { margin-left: .08em; }

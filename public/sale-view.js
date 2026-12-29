@@ -16,11 +16,18 @@
     if (text) n.textContent = text;
     return n;
   }
+  /* "2/" in front of the price, read aloud as "2 for". */
+  function qty(cls, n) {
+    var q = el("span", cls), show = el("span", "", n + "/");
+    show.setAttribute("aria-hidden", "true");
+    q.append(show, el("span", "sr", n + " for "));
+    return q;
+  }
   function row(item) {
     var li = el("li", "deal"), what = el("span", "deal-what"), cost = el("span", "deal-cost"), line = el("span", "deal-line");
     what.appendChild(el("span", "deal-name", item.name));
     if (item.size) { what.append(" "); what.appendChild(el("span", "deal-size", item.size)); }
-    if (item.qty) { line.appendChild(el("span", "deal-qty", item.qty + " for")); line.append(" "); }
+    if (item.qty) line.appendChild(qty("deal-qty", item.qty));
     line.appendChild(el("b", "deal-price", "$" + item.price));
     cost.appendChild(line);
     if (item.tax) { cost.append(" "); cost.appendChild(el("span", "deal-tax", "Tax included")); }
@@ -45,7 +52,7 @@
       li.appendChild(text);
       return li;
     }
-    if (item.qty) { cost.appendChild(el("span", "card-qty", item.qty + " for")); cost.append(" "); }
+    if (item.qty) cost.appendChild(qty("card-qty", item.qty));
     cents.append(el("span", "sr", "."), p[1] || "00");
     price.append(el("small", "", "$"), p[0], cents);
     cost.appendChild(price);
